@@ -55,7 +55,7 @@ O nome vai na peça exatamente como o escrever no pedido, com os acentos e as ma
 
 **As peças personalizadas não têm direito de livre resolução** desde que confirmamos o pedido, mesmo que ainda não as tenhamos começado: são as que levam um nome, um tema, cores ou outro pormenor que nos pediu, e os retratos e as pinturas por encomenda (Decreto-Lei n.º 24/2014, artigo 17.º, n.º 1, alínea c)). Escolher uma cor ou um tamanho, de entre os que propomos, não torna uma peça personalizada.
 
-As peças **não personalizadas** podem ser devolvidas: tem 14 dias a contar do dia em que as recebe para desistir da compra, sem dar qualquer justificação. Basta dizer-nos que desiste: por {{whatsapp}}, por email ou com o formulário da página [Desistir de uma compra](/desistir/).
+As peças **não personalizadas** podem ser devolvidas: tem 14 dias a contar do dia em que as recebe para desistir da compra. Para desistir, diga-nos por {{whatsapp}}, por email ou com o formulário da página [Desistir de uma compra](/desistir/).
 
 Devolvemos tudo o que pagou por essas peças, incluindo os portes de envio (até ao valor do envio mais barato), em 14 dias a contar da sua comunicação e pelo mesmo meio de pagamento. Podemos esperar pelas peças, ou pela prova de que as enviou, antes de reembolsar. Tem 14 dias a contar da comunicação para as devolver, sem uso além do necessário para as ver. Os custos da devolução ficam a seu cargo.
 

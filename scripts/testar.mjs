@@ -105,6 +105,12 @@ if (!fs.existsSync(cache)) {
       const h = html('index.html');
       assert.ok(!h.includes('data-juntar="'), 'há um botão de juntar num cartão');
     });
+    // (22 nov 2026, o Renato) a desistência diz o prazo e onde estão as condições, sem empurrar o cliente para desistir
+    teste('a desistência sem «sem dar justificação», «basta dizer-nos» nem «como desistir»', () => {
+      for (const p of ['desistir', 'termos-e-condicoes', 'perguntas-frequentes']) {
+        assert.doesNotMatch(html(`${p}/index.html`), /(?<!in)justifica|motivo|\bbasta\b|vê como|veja como|como desistir/i, p);
+      }
+    });
   }
   fs.rmSync(saida, { recursive: true, force: true });
 }

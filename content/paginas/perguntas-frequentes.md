@@ -33,4 +33,4 @@ Pode: no pedido, escolha o levantamento em {{localidade}}, sem portes. {{levanta
 
 ## Posso trocar ou devolver?
 
-As peças personalizadas são feitas para si: não se devolvem por desistência. As outras pode devolvê-las em 14 dias, sem dar justificação, e os portes da devolução ficam a seu cargo ([como desistir](/desistir/)). Se houver um defeito ou um erro nosso, tem direito à reparação ou à troca da peça ([garantia legal](/garantia/)).
+As peças personalizadas são feitas para si: não se devolvem por desistência. As outras pode devolvê-las em 14 dias e os portes da devolução ficam a seu cargo ([veja as condições](/desistir/)). Se houver um defeito ou um erro nosso, tem direito à reparação ou à troca da peça ([garantia legal](/garantia/)).
