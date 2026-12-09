@@ -1,6 +1,6 @@
 titulo: Resolução de litígios
 descricao: Como reclamar e a que centros de arbitragem de consumo pode recorrer. Em Leiria, onde estamos, é o CNIACC.
-atualizado: 2026-11-16
+atualizado: 2026-12-09
 indexar: não
 ---
 ## Fale primeiro connosco
@@ -19,7 +19,7 @@ Num litígio de consumo, pode recorrer a uma entidade de resolução alternativa
 - **CACRC** — Centro de Arbitragem de Conflitos de Consumo da Região de Coimbra (distrito de Coimbra): [cacrc.pt](https://cacrc.pt/)
 - **CIMAAL** — Centro de Informação, Mediação e Arbitragem do Algarve: [consumoalgarve.pt](https://consumoalgarve.pt/)
 - **CACC RAM** — Centro de Arbitragem de Conflitos de Consumo da Região Autónoma da Madeira: [madeira.gov.pt/cacc](https://www.madeira.gov.pt/cacc/)
-- **CIMARA** — Centro de Informação, Mediação e Arbitragem de Consumo da Região Açores: [ocimara.pt](https://ocimara.pt/)
+- **CIMARA** — Centro de Informação, Mediação e Arbitragem de Consumo da Região Açores
 - **CAUAL** — Centro de Arbitragem da Universidade Autónoma de Lisboa: [arbitragem.grupoautonoma.pt](https://arbitragem.grupoautonoma.pt/)
 
 A lista atualizada está no [Portal do Consumidor](https://www.consumidor.gov.pt/resolucaoalternativalitigiosdeconsumo/centros-de-arbitragem2/encontrar-a-entidade-competente/lista-de-contactos).
